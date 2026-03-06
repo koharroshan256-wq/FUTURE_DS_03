@@ -14,7 +14,7 @@ const Index = () => {
 
   const overallConv = ((totals.customers / totals.visitors) * 100).toFixed(2);
 
-  let bestChannel = channels[0];
+  let bestChannel: string = channels[0];
   let bestConv = 0;
   for (const ch of channels) {
     const conv = byChannel[ch].customers / byChannel[ch].visitors;

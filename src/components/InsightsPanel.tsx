@@ -6,7 +6,7 @@ export function InsightsPanel() {
   const byChannel = getAggregatedByChannel();
 
   // Find best channel by overall conversion
-  let bestChannel = channels[0];
+  let bestChannel: string = channels[0];
   let bestConv = 0;
   for (const ch of channels) {
     const conv = byChannel[ch].customers / byChannel[ch].visitors;
@@ -14,7 +14,7 @@ export function InsightsPanel() {
   }
 
   // Find lowest cost per customer
-  let cheapestChannel = channels[0];
+  let cheapestChannel: string = channels[0];
   let lowestCPC = Infinity;
   for (const ch of channels) {
     const cpc = byChannel[ch].spend / byChannel[ch].customers;
